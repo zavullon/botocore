@@ -24772,6 +24772,11 @@
           "documentation":"<p>Specifies whether RAM monitoring is enabled for the instance.</p>",
           "locationName":"ramMonitoring"
         },
+        "GpuMonitoring":{
+          "shape":"Boolean",
+          "documentation":"<p>Specifies whether GPU monitoring is enabled for the instance.</p>",
+          "locationName":"gpuMonitoring"
+        },
         "SubnetId":{
           "shape":"SubnetId",
           "documentation":"<p>[EC2-VPC] The ID of the subnet in which to launch the instance.</p>",
@@ -25315,6 +25320,11 @@
           "documentation":"<p>Specifies whether RAM monitoring is enabled for the instance.</p>",
           "locationName":"ramMonitoring"
         },
+        "GpuMonitoring":{
+          "shape":"Boolean",
+          "documentation":"<p>Specifies whether GPU monitoring is enabled for the instance.</p>",
+          "locationName":"gpuMonitoring"
+        },
         "RemoteConsole":{
           "shape":"String",
           "documentation":"<p>The remote console type.</p>",
@@ -25559,6 +25569,11 @@
           "shape":"AttributeBooleanValue",
           "documentation":"<p>Specifies whether RAM monitoring is enabled for the instance.</p>",
           "locationName":"ramMonitoring"
+        },
+        "GpuMonitoring":{
+          "shape":"Boolean",
+          "documentation":"<p>Specifies whether GPU monitoring is enabled for the instance.</p>",
+          "locationName":"gpuMonitoring"
         },
         "RamdiskId":{
           "shape":"AttributeValue",
@@ -29873,6 +29888,11 @@
           "shape":"AttributeBooleanValue",
           "documentation":"<p>Specifies whether RAM monitoring is enabled for the instance.</p>",
           "locationName":"ramMonitoring"
+        },
+        "GpuMonitoring":{
+          "shape":"Boolean",
+          "documentation":"<p>Specifies whether GPU monitoring is enabled for the instance.</p>",
+          "locationName":"gpuMonitoring"
         },
         "Ramdisk":{
           "shape":"AttributeValue",
@@ -34918,6 +34938,10 @@
           "shape":"Boolean",
           "documentation":"<p>Specifies whether RAM monitoring is enabled for the instance.</p>"
         },
+        "GpuMonitoring":{
+          "shape":"Boolean",
+          "documentation":"<p>Specifies whether GPU monitoring is enabled for the instance.</p>"
+        },
         "Placement":{
           "shape":"LaunchTemplatePlacementRequest",
           "documentation":"<p>The placement for the instance.</p>"
@@ -36088,6 +36112,11 @@
           "shape":"Boolean",
           "documentation":"<p>Specifies whether RAM monitoring is enabled for the instance.</p>",
           "locationName":"ramMonitoring"
+        },
+        "GpuMonitoring":{
+          "shape":"Boolean",
+          "documentation":"<p>Specifies whether GPU monitoring is enabled for the instance.</p>",
+          "locationName":"gpuMonitoring"
         },
         "Placement":{
           "shape":"LaunchTemplatePlacement",
